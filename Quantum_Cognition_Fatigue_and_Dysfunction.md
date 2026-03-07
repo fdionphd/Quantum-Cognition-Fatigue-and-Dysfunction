@@ -3,7 +3,7 @@
 Thesis Research Draft
 
 **Date:** 2024-12-23
-**Author:** F. Dion, Ph.D.
+**Author:** Dion Fryson, Ph.D.
 **ORCID:** https://orcid.org/0009-0008-2558-4897
 **DOI:** 10.5281/zenodo.18398591
 **Subject:** Consciousness Studies
@@ -198,7 +198,7 @@ True cognitive health is defined by **Coherent Agency**: the state in which acti
 *   Baddeley, A. (2003). Working memory: Looking back and looking forward. *Nature Reviews Neuroscience*, *4*(10), 829-839.
 *   Bawden, D., & Robinson, L. (2009). The dark side of information: Overload, anxiety and other paradoxes and pathologies. *Journal of Information Science*, *35*(2), 180-191.
 *   Csikszentmihalyi, M. (1993). *The evolving self: A psychology for the third millennium*. HarperPerennial.
-*   F. Dion, Ph.D. (2025). *Quantum Cognition Fatigue and Dysfunction*. TUOS Press. https://doi.org/10.5281/zenodo.18398591
+*   Dion Fryson, Ph.D. (2025). *Quantum Cognition Fatigue and Dysfunction*. TUOS Press. https://doi.org/10.5281/zenodo.18398591
 *   Kahneman, D. (2011). *Thinking, fast and slow*. Farrar, Straus and Giroux.
 *   Lutz, A., Slagter, H. A., Dunne, J. D., & Davidson, R. J. (2008). Attention regulation and monitoring in meditation. *Trends in Cognitive Sciences*, *12*(4), 163-169.
 *   Porges, S. W. (2011). *The polyvagal theory: Neurophysiological foundations of emotions, attachment, communication, and self-regulation*. W. W. Norton & Company.
@@ -210,5 +210,5 @@ True cognitive health is defined by **Coherent Agency**: the state in which acti
 
 ***
 
-**Primary Author:** F. Dion, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
-**Formal Citation:** F. Dion, Ph.D. (2025). *Quantum Cognition Fatigue and Dysfunction*. TUOS Press. https://doi.org/10.5281/zenodo.18398591
+**Primary Author:** Dion Fryson, Ph.D. (ORCID: [0009-0008-2558-4897](https://orcid.org/0009-0008-2558-4897))
+**Formal Citation:** Dion Fryson, Ph.D. (2025). *Quantum Cognition Fatigue and Dysfunction*. TUOS Press. https://doi.org/10.5281/zenodo.18398591
